@@ -1,4 +1,5 @@
-## Hi there 👋
+<h1 align="center"><b>Hi, I am Juan Manuel </b></h1>
+
 
 <!--
 **Alessandro-sm/Alessandro-sm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
